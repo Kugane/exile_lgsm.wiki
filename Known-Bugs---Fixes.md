@@ -1,0 +1,1 @@
+If Arma say "Missing Addons" pls try chmod 775 the @Exile & @ExileServer & all subfolder in them.
